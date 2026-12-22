@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.35.1] - 2026-12-22
+
+### Security
+
+- Updated bundled and transitive dependencies with known vulnerabilities: `cross-spawn` 7.1.2, `hono` 4.13.28, `@hono/node-server` 2.1.13, and `papaparse` 5.7.2 (plus `vite` 8.4.5 for development)
+
 ## [0.35.0] - 2026-11-24
 
 ### Removed
